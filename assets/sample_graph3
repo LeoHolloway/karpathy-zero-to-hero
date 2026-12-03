@@ -1,0 +1,8 @@
+digraph {
+	graph [rankdir=LR]
+	4592611072 [label="{ b | data 6.0000 | grad 1.0000 }" shape=record]
+	"4592611072+" [label="+"]
+	"4592611072+" -> 4592611072
+	4592610736 [label="{ a | data 3.0000 | grad 2.0000 }" shape=record]
+	4592610736 -> "4592611072+"
+}
